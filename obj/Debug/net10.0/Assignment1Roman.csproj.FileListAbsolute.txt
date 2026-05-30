@@ -1,0 +1,15 @@
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\bin\Debug\net10.0\Assignment1Roman.exe
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\bin\Debug\net10.0\Assignment1Roman.deps.json
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\bin\Debug\net10.0\Assignment1Roman.runtimeconfig.json
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\bin\Debug\net10.0\Assignment1Roman.dll
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\bin\Debug\net10.0\Assignment1Roman.pdb
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.AssemblyInfoInputs.cache
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.AssemblyInfo.cs
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.csproj.CoreCompileInputs.cache
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.sourcelink.json
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.dll
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\refint\Assignment1Roman.dll
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.pdb
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\Assignment1Roman.genruntimeconfig.cache
+C:\Users\roman\Documents\2020SUMMER\Assignment1Roman\obj\Debug\net10.0\ref\Assignment1Roman.dll

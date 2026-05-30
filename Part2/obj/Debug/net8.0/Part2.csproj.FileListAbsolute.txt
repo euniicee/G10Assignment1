@@ -1,0 +1,15 @@
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Part2
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Assignment1TestText.txt
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Part2.deps.json
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Part2.runtimeconfig.json
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Part2.dll
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/bin/Debug/net8.0/Part2.pdb
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.AssemblyInfoInputs.cache
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.AssemblyInfo.cs
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.csproj.CoreCompileInputs.cache
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.dll
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/refint/Part2.dll
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.pdb
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/Part2.genruntimeconfig.cache
+/Users/euniceoladele/Documents/COIS2020/greyfantasy_euniicee_melissawarchild/Part2/obj/Debug/net8.0/ref/Part2.dll
